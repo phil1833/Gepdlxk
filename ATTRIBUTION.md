@@ -4,7 +4,8 @@
   <https://www.openstreetmap.org/copyright>
 - **U.S. Geological Survey, 3D Elevation Program (3DEP).** Terrain and lidar.
   <https://www.usgs.gov/3d-elevation-program>
-- **USDA National Agriculture Imagery Program (NAIP).** Aerial photos of July 11 and 14, 2022, obtained from the USGS server.
+- **USDA National Agriculture Imagery Program (NAIP).** Aerial photos of June and July 2022, obtained from the USGS server.
+  Part of the area around Heron Lakes is from July 31, 2017.
 - **The Reserve Vineyards and Golf Club.** Par, handicap and yardages for The Reserve.
 
 The originals were cropped, resized and converted for the game. None of these organizations endorses this project.
